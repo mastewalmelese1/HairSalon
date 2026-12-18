@@ -5,201 +5,215 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CustomerRegistrationAvailableAppointment</title>
     <meta name="description" content="maya hair salon">
-<link rel="icon" href="../image/salon10.jpg">
+    <link rel="icon" href="../image/salon10.jpg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-    <nav><h2><br>
-       <a href="../index.html">Home Page</a>&nbsp; &nbsp;&nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; 
-       <a href="./HairStyle.html">Hair Style</a>&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
-       <a href="./ContactUs.html">Contact US</a>
-    </h2></nav><br> <hr> <br>
-    <main>
-    <h1>Available Appointment</h1>
-    <table border="1">
-    <thead>
-    <tr>
-  <th>Time</th>
-  <th>Monday</th>
-  <th>Tuesday</th>
-  <th>Wednesday</th>
-  <th>Thursday</th>
-  <th>Friday</th>
-  <th>Saturday</th>   
-  <th>Sunday</th>  
-  </tr>   
-    </thead>
+    <header class="nav">
+        <a class="logo" href="../index.html">Maya Hair Salon</a>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home Page</a></li>
+                <li><a href="./HairStyle.html">Hair Style</a></li>
+                <li><a href="./ContactUs.html">Contact US</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="page-container">
+        <h1>Available Appointment</h1>
 
-    <tbody>
-<tr>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; 3:00-5:00 &nbsp; &nbsp; &nbsp; &nbsp;</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available &nbsp; &nbsp; &nbsp; &nbsp;</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked &nbsp; &nbsp; &nbsp; &nbsp;</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked &nbsp; &nbsp; &nbsp; &nbsp;</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available &nbsp; &nbsp; &nbsp; &nbsp;</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked &nbsp; &nbsp; &nbsp; &nbsp;</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available &nbsp; &nbsp; &nbsp; &nbsp;</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked &nbsp; &nbsp; &nbsp; &nbsp;</td>
-</tr>
-<tr>
-    <td >&nbsp; &nbsp; &nbsp; &nbsp; 5:00-7:00</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-</tr>
-<tr>
-    <td>&nbsp; &nbsp; &nbsp; Lunch Time </td>
-    <td colspan="7"></td>
-</tr>
-<tr>
-    <td >&nbsp; &nbsp; &nbsp; &nbsp; 8:00-10:00</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-</tr>
-<tr>
-    <td >&nbsp; &nbsp; &nbsp; 10:00-12:00</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-</tr>
-<tr>
-    <td >&nbsp; &nbsp; &nbsp; &nbsp; 12:00-2:00</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-</tr>
-<tr>
-    <td >&nbsp; &nbsp; &nbsp; &nbsp; 2:00-4:00</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Available</td>
-    <td>&nbsp; &nbsp; &nbsp; &nbsp; Booked</td>
-</tr>
-    </tbody>
-    </table>
-    <br><br>
-    
-    <h2>How to Book an Appointment</h2>
+        <div class="table-card">
+            <table class="schedule-table">
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Monday</th>
+                        <th>Tuesday</th>
+                        <th>Wednesday</th>
+                        <th>Thursday</th>
+                        <th>Friday</th>
+                        <th>Saturday</th>
+                        <th>Sunday</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>3:00-5:00</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-booked">Booked</td>
+                    </tr>
+                    <tr>
+                        <td>5:00-7:00</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-booked">Booked</td>
+                    </tr>
+                    <tr class="lunch-row">
+                        <td>Lunch Time</td>
+                        <td colspan="7"></td>
+                    </tr>
+                    <tr>
+                        <td>8:00-10:00</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-booked">Booked</td>
+                    </tr>
+                    <tr>
+                        <td>10:00-12:00</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-booked">Booked</td>
+                    </tr>
+                    <tr>
+                        <td>12:00-2:00</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-booked">Booked</td>
+                    </tr>
+                    <tr>
+                        <td>2:00-4:00</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-booked">Booked</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-available">Available</td>
+                        <td class="slot-booked">Booked</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
 
-<ol>
-    <li>Check the available appointment times.</li>
-    <li>Enter your personal information.</li>
-    <li>Select your preferred hairstyle.</li>
-    <li>Choose your appointment date.</li>
-    <li>Select your preferred time.</li>
-    <li>Submit your registration form.</li>
-</ol>
+        <div class="booking-row">
+            <form class="appointment-form">
+                <h2>Customer Information</h2>
 
-   <form>
+                <div class="form-group">
+                    <label>Full Name:</label>
+                    <input type="text" name="fullname" placeholder="Enter your full name" required>
+                </div>
 
-        <h2>Customer Information</h2>
+                <div class="form-group">
+                    <label>Email:</label>
+                    <input type="email" name="email" placeholder="email address">
+                </div>
 
-        <label>Full Name:</label><br>
-        <input type="text" name="fullname"
-               placeholder="Enter your full name" required>
-        <br><br>
+                <div class="form-group">
+                    <label>Phone Number:</label>
+                    <input type="tel" name="phone" placeholder="Enter your phone number" required>
+                </div>
 
-        <label>Email:</label><br>
-        <input type="email"  name="email" 
-        placeholder="email address"><br><br>
-        
+                <h3 class="section-gap">Appointment Information</h3>
 
-        <label>Phone Number:</label><br>
-        <input type="tel" name="phone"
-               placeholder="Enter your phone number" required>
-        <br><br>
+                <div class="form-group">
+                    <label>Choose Your Hairstyle:</label>
+                    <select name="hairstyle" required>
+                        <option value="">Select a hairstyle</option>
+                        <option>Box Braids</option>
+                        <option>Cornrows</option>
+                        <option>Goddess Braids</option>
+                        <option>Hair Weaving</option>
+                        <option>Twist Hairstyle</option>
+                        <option>Haircut</option>
+                    </select>
+                </div>
 
-        
-         <h3>Appointment Information</h3>
+                <div class="form-group">
+                    <label>Choose Appointment Date:</label>
+                    <select name="day" required>
+                        <option value="">Select a day</option>
+                        <option>Monday</option>
+                        <option>Tuesday</option>
+                        <option>Wednesday</option>
+                        <option>Thursday</option>
+                        <option>Friday</option>
+                        <option>Saturday</option>
+                        <option>Sunday</option>
+                    </select>
+                </div>
 
-        <label>Choose Your Hairstyle:</label><br>
+                <div class="form-group">
+                    <label>Choose Appointment Time:</label>
+                    <select name="time" required>
+                        <option value="">Select a time</option>
+                        <option>3:00-5:00</option>
+                        <option>5:00-7:00</option>
+                        <option>8:00-10:00</option>
+                        <option>10:00-12:00</option>
+                        <option>12:00-2:00</option>
+                        <option>2:00-4:00</option>
+                    </select>
+                </div>
 
-        <select name="hairstyle" required>
-            <option value="">Select a hairstyle</option>
-            <option>Box Braids</option>
-            <option>Cornrows</option>
-            <option>Goddess Braids</option>
-            <option>Hair Weaving</option>
-            <option>Twist Hairstyle</option>
-            <option>Haircut</option>
-        </select><br><br>
+                <p><b>Please make sure that you select an available appointment time before submitting your form.</b></p>
 
-         <label>Choose Appointment Date:</label><br>
-         <select name="day" required>
-            <option value="">Select a day</option>
-            <option>Monday</option>
-            <option>Tuesday</option>
-            <option>Wednesday</option>
-            <option>Thursday</option>
-            <option>Friday</option>
-            <option>Saturday</option>
-            <option>Sunday</option>
-        </select>
-        <br><br>
+                <div class="form-actions">
+                    <input type="submit" value="Register and Book Appointment" class="btn">
+                    <input type="reset" value="Clear Form" class="btn-secondary">
+                </div>
+            </form>
 
+            <section class="info-box">
+                <h2>How to Book an Appointment</h2>
+                <ol>
+                    <li>Check the available appointment times.</li>
+                    <li>Enter your personal information.</li>
+                    <li>Select your preferred hairstyle.</li>
+                    <li>Choose your appointment date.</li>
+                    <li>Select your preferred time.</li>
+                    <li>Submit your registration form.</li>
+                </ol>
 
-        <label>Choose Appointment Time:</label><br>
-        <select name="time" required>
-            <option value="">Select a time</option>
-            <option>3:00-5:00</option>
-            <option>5:00-7:00</option>
-            <option>8:00-10:00</option>
-            <option>10:00-12:00</option>
-            <option>12:00-2:00</option>
-            <option>2:00-4:00</option>
-        </select>
-        <p><b> Please make sure that you select an available appointment time before submitting your form.</b></p>
-        <br><br>
-        <h3>Important Notice</h3>
+                <h3 class="info-gap">Important Notice</h3>
+                <ul>
+                    <li>Please provide correct contact information.</li>
+                    <li>Choose an available appointment time.</li>
+                    <li>Please arrive on time for your appointment.</li>
+                </ul>
 
-<ul>
-    <li>Please provide correct contact information.</li>
-    <li>Choose an available appointment time.</li>
-    <li>Please arrive on time for your appointment.</li>
-</ul><br>
+                <p class="arrival-note">Please arrive on time or 10 minutes before your appointment. Late arrival is not accepted so every client gets their full session.</p>
 
-        <label>Additional Message:</label><br>
-        <textarea name="message" rows="4" cols="40" placeholder="Write your special requests here"></textarea>
-        <br><br>
+                <div class="note-message info-gap">
+                    <p><b>Leave a Message:</b></p>
+                    <textarea name="message" rows="5" cols="40" placeholder="Write your special requests here"></textarea>
+                </div>
+            </section>
+        </div>
+    </main>
 
-        <input type="submit" value="Register and Book Appointment">
-        <input type="reset" value="Clear Form">
-        <br><br>
-</form>
-</main>
-    <hr><footer>
-        <p><b>Maya Hair Salon</b></p>
-        <p><b>Opening Hours:</b> Monday 3:00 AM - 4:00 PM and Sunday closed after 7:00</p>
-        <p><b>Phone:</b>
-        <a href="tel:+251911000000">
-        +251 911 000 000</a></p>
-         <p>Email:
-        <a href="mailto:mayahairsalon@gmail.com">
-            mayahairsalon@gmail.com
-        </a>
-    </p>
-    <p>Location: 4 Kilo, Addis Ababa, Ethiopia</p>
-     <p>Copyright &copy; 2026 Maya Hair Salon.
-    All Rights Reserved.</p>
+    <footer id="site-footer">
+        <div class="footer-row">
+            <p><b>Maya Hair Salon</b></p>
+            <p><b>Opening Hours:</b> Monday 3:00 AM - 4:00 PM and Sunday closed after 7:00</p>
+            <p><b>Phone:</b>
+            <a href="tel:+251911000000">+251 911 000 000</a></p>
+            <p>Email:
+            <a href="mailto:mayahairsalon@gmail.com">mayahairsalon@gmail.com</a></p>
+            <p>Location: 4 Kilo, Addis Ababa, Ethiopia</p>
+            <p>Copyright &copy; 2026 Maya Hair Salon. All Rights Reserved.</p>
+        </div>
     </footer>
 </body>
 </html>
