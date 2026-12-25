@@ -111,25 +111,25 @@
                 <h2>Customer Information</h2>
 
                 <div class="form-group">
-                    <label>Full Name:</label>
-                    <input type="text" name="fullname" placeholder="Enter your full name" required>
+                    <label for="fullname">Full Name:</label>
+                    <input id="fullname" type="text" name="fullname" placeholder="Enter your full name" required>
                 </div>
 
                 <div class="form-group">
-                    <label>Email:</label>
-                    <input type="email" name="email" placeholder="email address">
+                    <label for="email">Email:</label>
+                    <input id="email" type="email" name="email" placeholder="email address">
                 </div>
 
                 <div class="form-group">
-                    <label>Phone Number:</label>
-                    <input type="tel" name="phone" placeholder="Enter your phone number" required>
+                    <label for="phone">Phone Number:</label>
+                    <input id="phone" type="tel" name="phone" placeholder="Enter your phone number" required>
                 </div>
 
                 <h3 class="section-gap">Appointment Information</h3>
 
                 <div class="form-group">
-                    <label>Choose Your Hairstyle:</label>
-                    <select name="hairstyle" required>
+                    <label for="hairstyle">Choose Your Hairstyle:</label>
+                    <select id="hairstyle" name="hairstyle" required>
                         <option value="">Select a hairstyle</option>
                         <option>Box Braids</option>
                         <option>Cornrows</option>
@@ -141,8 +141,8 @@
                 </div>
 
                 <div class="form-group">
-                    <label>Choose Appointment Date:</label>
-                    <select name="day" required>
+                    <label for="day">Choose Appointment Date:</label>
+                    <select id="day" name="day" required>
                         <option value="">Select a day</option>
                         <option>Monday</option>
                         <option>Tuesday</option>
@@ -155,8 +155,8 @@
                 </div>
 
                 <div class="form-group">
-                    <label>Choose Appointment Time:</label>
-                    <select name="time" required>
+                    <label for="time">Choose Appointment Time:</label>
+                    <select id="time" name="time" required>
                         <option value="">Select a time</option>
                         <option>3:00-5:00</option>
                         <option>5:00-7:00</option>
@@ -170,8 +170,8 @@
                 <p><b>Please make sure that you select an available appointment time before submitting your form.</b></p>
 
                 <div class="form-actions">
-                    <input type="submit" value="Register and Book Appointment" class="btn">
-                    <input type="reset" value="Clear Form" class="btn-secondary">
+                    <button type="submit" class="btn">Register and Book Appointment</button>
+                    <button type="reset" class="btn-secondary">Clear Form</button>
                 </div>
             </form>
 
@@ -196,8 +196,8 @@
                 <p class="arrival-note">Please arrive on time or 10 minutes before your appointment. Late arrival is not accepted so every client gets their full session.</p>
 
                 <div class="note-message info-gap">
-                    <p><b>Leave a Message:</b></p>
-                    <textarea name="message" rows="5" cols="40" placeholder="Write your special requests here"></textarea>
+                    <label for="message"><b>Leave a Message:</b></label>
+                    <textarea id="message" name="message" rows="5" cols="40" placeholder="Write your special requests here"></textarea>
                 </div>
             </section>
         </div>
