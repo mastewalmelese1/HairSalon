@@ -1,3 +1,4 @@
+/*home page css*/
 * {
   box-sizing: border-box;
 }
@@ -5,18 +6,26 @@
 :root {
   --brand: #c2185b;
   --dark: #2b1420;
+  --page-bg: #fce4ec;
   --soft-bg: #fdf7f9;
   --card-bg: #ffffff;
   --radius: 12px;
 }
 
-body {
+body,
+body.home-page {
   margin: 0;
   font-family: "Poppins", Arial, sans-serif;
   font-size: 1rem;
   line-height: 1.5;
   color: #333333;
-  background-color: var(--soft-bg);
+  background-color: var(--page-bg);
+}
+
+#home-main {
+  width: 100%;
+  max-width: none;
+  background-color: var(--page-bg);
 }
 
 h1, h2 {
@@ -49,7 +58,7 @@ p {
 }
 
 .highlight {
-  background-color: #fce4ec;
+  background-color: var(--card-bg);
   border: 1px solid #f48fb1;
   margin: 0 48px 28px;
   padding: 16px 20px;
@@ -147,6 +156,7 @@ a.btn:visited,
   flex-wrap: wrap;
   gap: 24px;
   padding: 0 48px;
+  max-width: none;
 }
 
 .media-row,
@@ -225,8 +235,8 @@ a.btn:visited,
 
 .popular-box img {
   display: block;
-  width: 50%;
-  height: auto;
+  width: 70%;
+  height: 240px;
   margin: 0 auto;
   border-radius: var(--radius);
 }
@@ -240,8 +250,8 @@ figcaption {
 
 #site-footer {
   padding: 18px 48px;
-  background-color: #f2e8ed;
-  border-top: 1px solid #e5d5dc;
+  background-color: var(--page-bg);
+  border-top: 1px solid #ecaec9;
   color: #555555;
 }
 
@@ -255,4 +265,516 @@ figcaption {
 
 #site-footer p {
   margin: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*appointment page css*/
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --brand: #c2185b;
+  --dark: #2b1420;
+  --page-bg: #fce4ec;
+  --soft-bg: #fdf7f9;
+  --card-bg: #ffffff;
+  --radius: 12px;
+}
+
+body,
+body.appointment-page {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #333333;
+  background-color: var(--page-bg);
+}
+
+#appointment-main.page-container {
+  width: 100%;
+  max-width: none;
+  background-color: var(--page-bg);
+  margin: 24px 0;
+  padding: 0 72px 32px;
+  box-sizing: border-box;
+}
+
+h1, h2, h3 {
+  color: var(--dark);
+}
+
+h1 {
+  font-size: 2rem;
+  text-align: center;
+  letter-spacing: 1px;
+  margin: 28px 0 20px;
+}
+
+h2 {
+  font-size: 1.35rem;
+  margin: 0 0 12px;
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin: 18px 0 10px;
+}
+
+p {
+  color: #444444;
+}
+
+.table-card {
+  width: 100%;
+  background-color: var(--card-bg);
+  border: 1px solid #e5d5dc;
+  border-radius: var(--radius);
+  padding: 18px;
+  margin-bottom: 48px;
+  overflow-x: auto;
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.schedule-table th {
+  background-color: var(--dark);
+  color: #ffffff;
+  padding: 12px 10px;
+  border: 1px solid #e5d5dc;
+  font-weight: 600;
+}
+
+.schedule-table td {
+  padding: 10px 12px;
+  border: 1px solid #e5d5dc;
+  color: #333333;
+}
+
+.schedule-table .slot-available {
+  background-color: #fce4ec;
+  color: var(--dark);
+  font-weight: 600;
+}
+
+.schedule-table .slot-booked {
+  background-color: #ffffff;
+  color: #666666;
+}
+
+.schedule-table .lunch-row td {
+  background-color: #f2e8ed;
+  color: var(--dark);
+  font-weight: 600;
+}
+
+.booking-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  align-items: stretch;
+  margin-top: 24px;
+  margin-bottom: 28px;
+}
+
+.appointment-form {
+  flex: 1 1 380px;
+  background-color: var(--card-bg);
+  border: 1px solid #e5d5dc;
+  border-radius: var(--radius);
+  padding: 20px 24px;
+}
+
+.appointment-form h2 {
+  padding: 0;
+  margin: 0 0 14px;
+}
+
+.appointment-form .section-gap {
+  margin-top: 28px;
+  padding-top: 8px;
+}
+
+.info-box {
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color: var(--card-bg);
+  border: 1px solid #e5d5dc;
+  border-radius: var(--radius);
+  padding: 20px 24px;
+}
+
+.info-box h2 {
+  padding: 0;
+  margin: 0 0 4px;
+}
+
+.info-box h3 {
+  margin: 0 0 4px;
+}
+
+.info-box ul,
+.info-box ol {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.info-box li,
+.info-box li:first-child {
+  font-weight: 400;
+}
+
+.info-box .arrival-note {
+  margin: 4.5rem 0 0;
+}
+
+.info-box .info-gap {
+  margin-top: 4.25rem;
+}
+
+.note-message p {
+  margin: 0 0 8px;
+}
+
+.note-message textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border: 1px solid #d5c2cc;
+  border-radius: var(--radius);
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 1rem;
+  color: #333333;
+  background-color: #ffffff;
+}
+
+.note-message textarea:focus {
+  outline: 2px solid var(--brand);
+  border-color: var(--brand);
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d5c2cc;
+  border-radius: var(--radius);
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 1rem;
+  color: #333333;
+  background-color: #ffffff;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: 2px solid var(--brand);
+  border-color: var(--brand);
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 14px;
+  background-color: #fac6d8;
+  color: var(--dark);
+  border: 1px solid #f7a1bd;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: 600;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+.btn:hover,
+.btn:focus {
+  background-color: #f8bbd0;
+  color: var(--dark);
+  outline: 2px solid var(--brand);
+}
+
+.btn-secondary {
+  display: inline-block;
+  padding: 8px 14px;
+  background-color: #f2e8ed;
+  color: var(--dark);
+  border: 1px solid #d5c2cc;
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus {
+  background-color: #fce4ec;
+  color: var(--dark);
+  outline: 2px solid var(--brand);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*hairstyle page css*/
+:root {
+    --brand: #c2185b;
+    --dark: #880e4f;
+    --page-bg: #fce4ec;
+    --radius: 12px;
+}
+
+body.hairstyle-page {
+    background-color: var(--page-bg);
+    font-family: "Poppins", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333333;
+    line-height: 1.5;
+}
+
+#hairstyle-main.services-container {
+    width: 100%;
+    max-width: none;
+    background-color: var(--page-bg);
+    margin: 24px 0;
+    padding: 0 72px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+#hairstyle-main h1 {
+    font-size: 2rem;
+    color: #1f1f1f;
+    margin-bottom: 8px;
+}
+
+#hairstyle-main .subtitle {
+    color: #666666;
+    font-size: 1rem;
+    margin-bottom: 24px;
+}
+
+#hairstyle-main .styles-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 14px;
+}
+
+#hairstyle-main .style-card {
+    background-color: #ffffff;
+    border-radius: var(--radius);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    flex: 1 1 18%;
+    max-width: none;
+    display: flex;
+    flex-direction: column;
+    margin: 0 0 44px 0;
+    padding: 0 0 14px 0;
+    overflow: hidden;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#hairstyle-main .style-card img {
+    width: 100%;
+    height: 240px;
+    display: block;
+}
+
+#hairstyle-main .style-card figcaption {
+    padding: 10px 10px 0 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1 1 auto;
+}
+
+#hairstyle-main .style-title {
+    display: block;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: #222222;
+    margin-bottom: 8px;
+}
+
+#hairstyle-main .price-pill {
+    display: inline-block;
+    background-color: #e2789a;
+    color: #ffffff;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+#hairstyle-main .price-pill del {
+    color: #fce4ec;
+    text-decoration: line-through;
+}
+
+#hairstyle-main .price-pill ins {
+    text-decoration: none;
+}
+
+#hairstyle-main .book-btn {
+    display: inline-block;
+    background-color: var(--brand);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 7px 12px;
+    border-radius: 6px;
+    margin-top: auto;
+}
+
+#hairstyle-main .book-btn:hover,
+#hairstyle-main .book-btn:focus {
+    background-color: var(--dark);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*contact us page css*/
+body.contact-page {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333333;
+  background-color: #fce4ec;
+}
+
+#contact-main.contact-container {
+  background-color: #fce4ec;
+  padding: 24px 72px 40px;
+}
+
+#contact-main h1 {
+  font-size: 32px;
+  text-align: center;
+  color: #68092f;
+  margin: 0 0 8px 0;
+}
+
+#contact-main .subtitle {
+  text-align: center;
+  color: #666666;
+  margin: 0 0 28px 0;
+}
+
+#contact-main .contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: stretch;
+  margin-bottom: 24px;
+}
+
+#contact-main .contact-card,
+#contact-main .map-card {
+  flex: 1 1 340px;
+  text-align: left;
+  background-color: #ffffff;
+  border: 1px solid #e5d5dc;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(43, 20, 32, 0.08);
+  padding: 24px;
+}
+
+#contact-main h2 {
+  font-size: 20px;
+  color: #750834;
+  margin: 0 0 14px 0;
+}
+
+#contact-main p {
+  color: #333333;
+  margin: 0 0 12px 0;
+}
+
+#contact-main ul {
+  margin: 0 0 18px 0;
+  padding-left: 20px;
+}
+
+#contact-main .tagline {
+  font-style: italic;
+  color: #666666;
+  margin: 0;
+}
+
+#contact-main iframe {
+  width: 100%;
+  height: 335px;
+  border: 0;
+  border-radius: 10px;
+  display: block;
 }
